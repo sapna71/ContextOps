@@ -1,0 +1,10 @@
+{
+  "description": "Helps engineering teams search code and technical knowledge, assess change impact, investigate incidents, and evaluate retrieval quality in one workspace.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
